@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developer.atlassian.com)",
+      "WebSearch",
+      "WebFetch(domain:community.atlassian.com)",
+      "WebFetch(domain:support.atlassian.com)",
+      "Bash(go test:*)",
+      "Bash(./bin/bbp version:*)",
+      "Bash(make build:*)"
+    ]
+  }
+}
